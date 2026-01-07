@@ -1,0 +1,2 @@
+-this is only for learning git and git hub
+-you are amazing
